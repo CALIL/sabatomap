@@ -113,13 +113,12 @@ $gradle_path = "C:\Users\deguc\Desktop\gradle-8.10.2\bin\"
 
 ## cordova platform add でエラーが出る場合
 
-プラグインを入れなおしてみる
+`platforms/` と `plugins/` は生成物なので、消して作り直す（プラグインは `package.json` から入る）
 
 ```powershell
-cordova plugin rm cordova-plugin-ibeacon
-cordova plugin add https://github.com/CALIL/cordova-plugin-ibeacon
-cordova plugin rm cordova-plugin-device-orientation
-cordova plugin add https://github.com/CALIL/cordova-plugin-device-orientation
+Remove-Item -Recurse -Force platforms, plugins
+npm ci
+npx cordova prepare
 ```
 
 ## アイコン

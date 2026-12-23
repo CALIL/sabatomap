@@ -1,0 +1,8 @@
+{
+  "name": "cordova-fetch-pacote",
+  "version": "1.0.0",
+  "private": true,
+  "description": "cordova-fetch が使う pacote.manifest() の代わり。パッケージ名だけを返す",
+  "main": "index.js",
+  "license": "MIT"
+}
