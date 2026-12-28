@@ -35,7 +35,7 @@
     "cordova-plugin-device": "^3.0.0",
     "cordova-plugin-device-orientation": "github:CALIL/cordova-plugin-device-orientation#16a87476e424d75540614772935a282b03ab2499",
     "cordova-plugin-network-information": "^3.1.0",
-    "cssnano": "^9.9.0",
+    "cssnano": "^10.0.0",
     "esbuild": "^0.28.2",
     "jsdom": "^31.3.0",
     "pacote": "file:tools/cordova-fetch-pacote",
